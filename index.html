@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Analog Clock</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="particles"></canvas>
+
+<div class="controls">
+    <button id="toggleTheme">Toggle Theme</button>
+    <input type="color" id="colorPicker">
+    <select id="timezoneSelect"></select>
+    <button id="manualBtn">Set Manual Time</button>
+</div>
+
+<div class="glass-card">
+    <div class="clock" id="clock">
+        <div class="hand hour" id="hour"></div>
+        <div class="hand minute" id="minute"></div>
+        <div class="hand second" id="second"></div>
+        <div class="center"></div>
+        <div id="numbersContainer"></div>
+    </div>
+
+    <div class="small-time-box" id="smallTime"></div>
+    <div class="ampm" id="ampm"></div>
+    <div class="date" id="date"></div>
+</div>
+
+<div id="manualDialog" class="dialog-overlay">
+    <div class="dialog-box">
+        <h3>Set Date & Time</h3>
+        <input type="date" id="manualDate">
+
+        <div class="time-inputs">
+            <input type="number" id="manualHour" min="1" max="12" placeholder="HH">
+            <input type="number" id="manualMinute" min="0" max="59" placeholder="MM">
+            <select id="manualAMPM">
+                <option>AM</option>
+                <option>PM</option>
+            </select>
+        </div>
+
+        <div class="dialog-buttons">
+            <button id="manualOk">OK</button>
+            <button id="manualCancel">Cancel</button>
+        </div>
+    </div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
